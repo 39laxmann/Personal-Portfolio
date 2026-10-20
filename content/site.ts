@@ -1,7 +1,7 @@
 export type Project = { title: string; type: string; description: string; details?: string[]; tags: string[]; href?: string; featured?: boolean };
 
 export const siteContent = {
-  person: { name: "Laxman Thapa Magar", initials: "LT", role: "Software Developer", profileImage: null as string | null },
+  person: { name: "Laxman Thapa Magar", initials: "LT", role: "Software Developer", profileImage: "/images/laxman-profile.png" as string | null },
   home: {
     badge: "Building, learning, and sharing",
     heading: "Hi, I’m Laxman",
