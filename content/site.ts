@@ -11,7 +11,12 @@ export const siteContent = {
     introduction: "I’m Laxman Thapa Magar, an undergraduate engineering student at Pulchowk Campus, Tribhuvan University, originally from Baglung, Nepal. My interests span software development, artificial intelligence, machine learning, and cloud computing. I enjoy learning by building—from mobile applications to research tools—and exploring how technology can solve practical problems.",
   },
   contact: { email: null as string | null },
-  socials: { github: null as string | null, linkedin: null as string | null },
+  socials: {
+    linkedin: "https://www.linkedin.com/in/laxman-thapa-magar-53b7422a2/" as string | null,
+    github: "https://github.com/39laxmann" as string | null,
+    facebook: "https://www.facebook.com/laxman.thapa.magar.372681" as string | null,
+    instagram: "https://www.instagram.com/39laxman/" as string | null,
+  },
   resumeUrl: null as string | null,
   certificationCredentialUrl: null as string | null,
   skills: [

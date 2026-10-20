@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, FolderGit2 } from "lucide-react";
-import { GitHubIcon, LinkedInIcon } from "@/components/social-icons";
+import { FacebookIcon, GitHubIcon, InstagramIcon, LinkedInIcon } from "@/components/social-icons";
 import { EmptyState, ProjectCard, SectionHeading } from "@/components/cards";
 import { siteContent } from "@/content/site";
 import { getPublishedPosts } from "@/lib/posts";
@@ -25,10 +25,12 @@ export default function HomePage() {
             </a>
           ) : null}
         </div>
-        {siteContent.socials.github || siteContent.socials.linkedin ? (
+        {Object.values(siteContent.socials).some(Boolean) ? (
           <div className="social-row" aria-label="Social links">
-            {siteContent.socials.github ? <a href={siteContent.socials.github} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><GitHubIcon /></a> : null}
             {siteContent.socials.linkedin ? <a href={siteContent.socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn"><LinkedInIcon /></a> : null}
+            {siteContent.socials.github ? <a href={siteContent.socials.github} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><GitHubIcon /></a> : null}
+            {siteContent.socials.facebook ? <a href={siteContent.socials.facebook} target="_blank" rel="noreferrer" aria-label="Facebook" title="Facebook"><FacebookIcon /></a> : null}
+            {siteContent.socials.instagram ? <a href={siteContent.socials.instagram} target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram"><InstagramIcon /></a> : null}
           </div>
         ) : null}
       </section>
