@@ -15,7 +15,7 @@ a { color:inherit; text-decoration:none; } button,input { font:inherit; } button
 .site-header,.main-content,.site-footer { width:min(100%,1024px); margin-inline:auto; padding-inline:24px; }
 .site-header { display:flex; align-items:center; justify-content:space-between; gap:24px; padding-block:24px; }
 .identity { display:inline-flex; align-items:center; gap:11px; min-width:0; border-radius:10px; }
-.avatar { width:40px; height:40px; flex:0 0 auto; border-radius:50%; border:1px solid var(--border); object-fit:cover; }
+.avatar { width:46px; height:46px; flex:0 0 auto; border-radius:50%; border:1px solid var(--border); object-fit:cover; }
 .avatar-initials { display:grid; place-items:center; background:var(--soft); font-size:12px; font-weight:700; letter-spacing:.02em; }
 .identity-copy { display:flex; min-width:0; flex-direction:column; line-height:1.3; }
 .identity-copy strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:14px; font-weight:650; }
