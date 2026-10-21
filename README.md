@@ -14,6 +14,12 @@ Edit `content/site.ts`. All profile details, optional contact/social links, skil
 
 Pages read posts through `lib/posts.ts`, a replaceable content adapter. A browser CMS can replace the local array later without redesigning the UI. Supported Markdown includes headings, paragraphs, lists, block quotes, links, images, inline code, and fenced code blocks with lightweight syntax highlighting and a copy button.
 
+## Add a moment
+
+1. Add event photos to `public/images/moments/`.
+2. Add a typed entry to `content/moments.ts` with a title, short description, optional date and location, and one or more images with descriptive alt text.
+3. Keep the newest entry first. The Moments page renders entries in array order and supports single- or multi-photo layouts.
+
 ## Local development
 
 ```bash
