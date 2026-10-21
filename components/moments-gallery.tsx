@@ -73,7 +73,7 @@ export function MomentsGallery({ moments }: { moments: Moment[] }) {
             <figure>
               <img src={activeImage.src} alt={activeImage.alt} />
               <figcaption>
-                <div><strong id="lightbox-title">{activeMoment.title}</strong><span>{activeImage.alt}</span></div>
+                <div><strong id="lightbox-title">{activeMoment.title}</strong></div>
                 {activeMoment.images.length > 1 ? <span aria-live="polite">{active.imageIndex + 1} / {activeMoment.images.length}</span> : null}
               </figcaption>
             </figure>
