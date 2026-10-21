@@ -18,7 +18,7 @@ Pages read posts through `lib/posts.ts`, a replaceable content adapter. A browse
 
 1. Add event photos to `public/images/moments/`.
 2. Add a typed entry to `content/moments.ts` with a title, short description, optional date and location, and one or more images with descriptive alt text.
-3. Keep the newest entry first. The Moments page renders entries in array order and supports single- or multi-photo layouts.
+3. Keep the newest entry first. The Moments page renders entries in array order as a responsive card grid and supports single- or multi-photo layouts. Every photo opens in a keyboard-accessible popup viewer when clicked.
 
 ## Local development
 
@@ -96,7 +96,9 @@ export default async function Home() {
   const requestHeaders = await headers();
   const userId = requestHeaders.get("oai-authenticated-user-id");
   const email = requestHeaders.get("oai-authenticated-user-email");
-  const encodedFullName = requestHeaders.get("oai-authenticated-user-full-name");
+  const encodedFullName = requestHeaders.get(
+    "oai-authenticated-user-full-name",
+  );
   const fullName =
     encodedFullName &&
     requestHeaders.get("oai-authenticated-user-full-name-encoding") ===
